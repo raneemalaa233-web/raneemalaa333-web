@@ -12,5 +12,6 @@ I'm a Business & Information Systems student passionate about **Data Analytics**
   An end-to-end data science project analyzing telecom customer behavior to identify churn drivers and propose practical retention actions.
 
 #### 📫 Connect with Me
-- **LinkedIn:** [https://www.linkedin.com/in/raneem-alaa-4a8995396?utm_source=share_via&utm_content=profile&utm_medium=member_android]
+- **LinkedIn:** [- **LinkedIn:** [Raneem Alaa on LinkedIn](https://www.linkedin.com/in/raneem-alaa-4a8995396/)
+- ]
 - 
